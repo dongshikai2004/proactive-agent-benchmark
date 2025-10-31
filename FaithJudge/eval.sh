@@ -1,0 +1,1 @@
+python FaithJudge/eval.py --model qwen/qwen3-8b --judge_model deepseek-v3.1
